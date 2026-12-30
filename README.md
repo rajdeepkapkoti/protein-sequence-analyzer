@@ -5,6 +5,13 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+[![Live Application](https://img.shields.io/badge/Live%20Application-Launch%20ProteinLab-00897B?style=for-the-badge&logo=streamlit&logoColor=white)](https://proteinlab-rajdeep.streamlit.app/)
+
+## Live Application
+
+**Access ProteinLab:** https://proteinlab-rajdeep.streamlit.app/
+
+No installation required. Analyze protein sequences directly in your browser.
 
 ## Overview
 
